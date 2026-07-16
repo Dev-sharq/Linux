@@ -1,0 +1,14 @@
+Generate a Key on local server using 
+ssh-keygen -t ed25519
+
+Enter to save on default path
+Enter to leave the passphrase empty. This removes the password requirement when using the key.
+
+-- Now Copy the Public Key to the Remote Server.
+Use the automated ssh-copy-id tool to copy your public key over to the remote host:
+bash
+
+ssh-copy-id <user>@<remote_server_ip>
+
+Verify using ssh <user>@<remote_server_ip>
+
